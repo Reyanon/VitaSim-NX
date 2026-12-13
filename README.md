@@ -16,7 +16,7 @@
 </p>
 
 <div align="center">
-  <video src="https://github.com/user-attachments/assets/c7e94125-0ec0-4cf4-a869-2df1c578abbc" controls width="720"></video>
+  <video src="https://github.com/user-attachments/assets/88efea2e-ad06-4220-b98e-960583aacfaf" controls width="720"></video>
   <p><a href="https://youtu.be/VcT5PNLP-e8">Watch on YouTube</a></p>
 </div>
 
