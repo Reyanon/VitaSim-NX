@@ -1,0 +1,79 @@
+name: App problem
+description: Menus, settings, controls, touch, the VitaSim UI, the first start or updates do not work on the Switch
+labels: ["app"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happens
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it
+      placeholder: |
+        1. Open ...
+        2. Press ...
+  - type: dropdown
+    id: touch
+    attributes:
+      label: Touch mode
+      options:
+        - Direct touch
+        - Trackpad
+        - Not about touch
+  - type: input
+    id: version
+    attributes:
+      label: VitaSim NX version
+      description: Shown in Settings > About (for example v1.0.0)
+    validations:
+      required: true
+  - type: dropdown
+    id: ui
+    attributes:
+      label: Interface
+      options:
+        - VitaSim UI
+        - Original
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: Console
+      options:
+        - Nintendo Switch
+        - Nintendo Switch OLED
+        - Nintendo Switch Lite
+    validations:
+      required: true
+  - type: dropdown
+    id: play
+    attributes:
+      label: Played
+      options:
+        - Handheld
+        - Docked (TV)
+    validations:
+      required: true
+  - type: dropdown
+    id: start
+    attributes:
+      label: Started from
+      options:
+        - Homebrew menu in title mode (R held while starting a game)
+        - Home-screen shortcut
+        - Album
+    validations:
+      required: true
+  - type: input
+    id: fw
+    attributes:
+      label: Firmware and Atmosphère version
+      description: For example "20.1.0, Atmosphère 1.9.0"
+  - type: textarea
+    id: shots
+    attributes:
+      label: Screenshot or video (optional)
