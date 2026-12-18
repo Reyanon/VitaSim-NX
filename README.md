@@ -89,8 +89,11 @@ saving and loading.
 
 - 60 fps, using the Switch's CPU cores for drawing the lot.
 - Interface size 1x / 1.2x / 1.3x (Settings > Graphics).
-- 16 languages: English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish,
-  Portuguese, Polish, Japanese, Korean, Simplified Chinese and Traditional Chinese.
+- The new interface's neighbourhood is a full-screen, scrollable map with a top bar, lot cards, the family bin and
+  its own Create-A-Family / Create-A-Sim screens.
+- 17 languages: English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish,
+  Portuguese, Polish, Japanese, Korean, Simplified Chinese, Traditional Chinese and Thai, plus Vietnamese with the
+  translation pack.
 - Saves use the original format and can be copied between the Switch, the PS Vita and the PC game.
 - The app checks GitHub for new releases and can update itself.
 

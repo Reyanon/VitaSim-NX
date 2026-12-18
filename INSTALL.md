@@ -83,7 +83,8 @@ switch/vitasim/
   the bundled Comic Neue and the Switch's system fonts are used, and every language works.
 - **Translation pack** (optional): some lines have no translation in the game files of non-English editions and are
   shown in English. `VitaSimNX-vX.Y.Z-translations.zip` from the same release fills them in: unzip it to the root of
-  the microSD card (it adds `switch/vitasim/lang/`).
+  the microSD card (it adds `switch/vitasim/lang/`). The pack also adds Vietnamese (with its font) to
+  Settings > Language.
 
 ## 3. Start VitaSim NX
 
