@@ -94,7 +94,10 @@ saving and loading.
 - 17 languages: English, French, German, Italian, Spanish, Dutch, Danish, Swedish, Norwegian, Finnish,
   Portuguese, Polish, Japanese, Korean, Simplified Chinese, Traditional Chinese and Thai, plus Vietnamese with the
   translation pack.
-- Saves use the original format and can be copied between the Switch, the PS Vita and the PC game.
+- Standard two-floor saves use the original format and can be copied between Switch, PS Vita and the PC game.
+- Optional **Maximum 12-floor houses** (Settings > Tweaks, off by default): in New UI, building on the upper floor
+  unlocks the next floor, up to 12. Original UI keeps two-floor controls. Disabling the tweak preserves upper floors.
+  High-rise saves are for Switch: Vita refuses to load them, and PC compatibility is not guaranteed. Back up saves first.
 - The app checks GitHub for new releases and can update itself.
 
 This is a work in progress: see [Known Issues](#6-known-issues).
