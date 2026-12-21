@@ -12,7 +12,7 @@
 
 <p align="center">
   <a href="https://github.com/Reyanon/VitaSim"><b>&#127918; Looking for the PS Vita version? &rarr; Reyanon/VitaSim</b></a><br>
-  <sub>Both versions are released together, with the same version numbers.</sub>
+  <sub>Platform-specific fixes may have separate releases.</sub>
 </p>
 
 <div align="center">
@@ -76,7 +76,7 @@
 VitaSim NX is a port of The Sims 1 (PC) to the Nintendo Switch. It runs on VitaSim, a new engine written from scratch that plays The Sims (2000) from the files of your own copy of the game:
 The Sims Legacy Collection, The Sims Complete Collection or an earlier complete edition. It aims to look and behave as closely as possible to the original PC game. VitaSim NX is that
 engine on the Nintendo Switch; the PS Vita version is at [Reyanon/VitaSim](https://github.com/Reyanon/VitaSim).
-Both are released together, with the same version numbers.
+Platform-specific fixes may have separate releases.
 
 The game is shown on the Switch's 1280x720 screen with a choice of interface: the original screens, or the new
 touch-friendly interface with movable windows, a picture-in-picture view of a Sim and smooth two-finger zoom.
@@ -140,10 +140,12 @@ The first start builds caches and takes a minute or two.
 | X | Delete / sell the object in hand (the original's Delete key) |
 | Y | Next Sim; held: modifier for build tools (the original's Shift) |
 | ZL / ZR | Zoom out / in |
+| L3 / R3 (stick click) | Follow the selected Sim / hide or show the HUD |
 | − / + | Next game speed / pause |
 | − and + together | Settings: language, controls, graphics, family helpers, cheats, About |
 
-Buttons can be reassigned in Settings > Controls.
+Buttons, including L3, R3, ZL and ZR, can be reassigned in Settings > Controls. Assigning one of these buttons
+disables its default shortcut. The − and + combination remains reserved for Settings.
 
 ## 6. Known Issues
 
