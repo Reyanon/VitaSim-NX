@@ -96,7 +96,7 @@ saving and loading.
   translation pack.
 - Standard two-floor saves use the original format and can be copied between Switch, PS Vita and the PC game.
 - Optional **Maximum 12-floor houses** (Settings > Tweaks, off by default): in New UI, building on the upper floor
-  unlocks the next floor, up to 12. Original UI keeps two-floor controls. Disabling the tweak preserves upper floors.
+  unlocks the next floor, up to 12; the view follows the selected floor. Original UI keeps two-floor controls. Disabling the tweak preserves upper floors.
   High-rise saves are for Switch: Vita refuses to load them, and PC compatibility is not guaranteed. Back up saves first.
 - The app checks GitHub for new releases and can update itself.
 
